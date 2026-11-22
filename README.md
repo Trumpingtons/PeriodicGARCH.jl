@@ -19,7 +19,7 @@ sqrt.(m.h)  # the conditional volatility
 
 ## Vignette
 
-[Periodic GARCH: volatility with a calendar dummy](vignette/PeriodicGARCH.pdf)
+[Periodic GARCH: volatility with a calendar dummy](vignette/PeriodicGARCH.tex), its LaTeX source: Pollis compiles it in Help > Documentation > Package Vignettes.
 
 ## License
 
