@@ -4,7 +4,7 @@ Periodic GARCH: volatility with a calendar dummy.
 
 Bollerslev and Ghysels's periodic GARCH(1,1), with a calendar dummy in the mean and the variance equation, fitted by quasi-maximum likelihood with robust standard errors, and the statistics of their Table 2.
 
-Article: Bollerslev, T. and Ghysels, E. (1996). Periodic autoregressive conditional heteroscedasticity. Journal of Business & Economic Statistics 14(2), 139-151. [doi:10.1080/07350015.1996.10524640](https://doi.org/10.1080/07350015.1996.10524640)
+Article: Bollerslev, T. and Ghysels, E. (1996). Periodic Autoregressive Conditional Heteroscedasticity. Journal of Business & Economic Statistics 14(2), 139-151. [doi:10.1080/07350015.1996.10524640](https://doi.org/10.1080/07350015.1996.10524640)
 
 ## Usage
 
