@@ -17,10 +17,6 @@ m.θ, m.se  # estimates and robust standard errors, in the order of PARAMETERS
 sqrt.(m.h)  # the conditional volatility
 ```
 
-## Vignette
-
-[Periodic GARCH: volatility with a calendar dummy](vignette/PeriodicGARCH.tex), its LaTeX source: Pollis compiles it in Help > Documentation > Package Vignettes.
-
 ## License
 
 MIT (see [LICENSE](LICENSE)).
